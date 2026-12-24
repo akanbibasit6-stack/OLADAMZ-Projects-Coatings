@@ -27,6 +27,8 @@
     .cta{background:var(--green);color:white;padding:85px 0;position:relative;overflow:hidden}.ctainner{display:flex;align-items:center;justify-content:space-between;gap:35px;position:relative;z-index:1}.cta h2{font:500 clamp(35px,4vw,52px)/1.2 "Playfair Display",serif;max-width:650px;margin-top:15px}.cta p{font-size:13px;color:#ffffffb8;margin-top:13px}
     .contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:65px}.contactcopy p{font-size:14px;color:var(--muted);line-height:1.9;margin:15px 0 28px}.detail{display:flex;align-items:center;gap:14px;margin:22px 0}.detail b{display:block;font-size:13px}.detail small{font-size:11px;color:var(--muted)}.panel{background:var(--cream);padding:38px}.panel h3{font:600 26px "Playfair Display",serif;margin-bottom:13px}.panel p{font-size:13px;color:var(--muted);line-height:1.8;margin-bottom:20px}.panel .btn{width:100%;margin-top:11px}
     footer{background:#102d23;color:#ffffffa8;padding:29px 0;font-size:11px}.footerrow{display:flex;justify-content:space-between;align-items:center;gap:20px}.footerrow b{color:#e5bd70}
+
+    .quick-chat{position:fixed;z-index:30;right:24px;bottom:24px;display:flex;align-items:center;gap:10px;padding:13px 18px;background:#168b55;color:#fff;border:2px solid #fff;border-radius:999px;box-shadow:0 8px 28px #0003;font-size:13px;font-weight:800;transition:transform .2s,box-shadow .2s}.quick-chat:hover{transform:translateY(-4px);box-shadow:0 12px 32px #0004}.quick-chat-icon{width:25px;height:25px;border:2px solid #ffffffc9;border-radius:50%;display:grid;place-items:center;font-size:15px;line-height:1}.quick-chat:focus-visible{outline:3px solid var(--orange);outline-offset:4px}@media(max-width:700px){.quick-chat{right:15px;bottom:15px;padding:11px 15px;font-size:12px}}
     .reveal{opacity:0;transform:translateY(25px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}@keyframes paint{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes zoom{to{transform:scale(1.08)}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
     @media(max-width:900px){.links{gap:16px}.links a{font-size:11px}.aboutgrid{gap:42px}.cards{grid-template-columns:repeat(2,1fr)}.projectsgrid{grid-template-columns:1fr 1fr}.project:first-child{grid-column:span 2}}
@@ -35,6 +37,7 @@
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
+<a class="quick-chat" href="https://wa.me/2348131182565?text=Hello%20OLADAMZ%20Projects%20%26%20Coatings%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener noreferrer" aria-label="Chat with OLADAMZ on WhatsApp"><span class="quick-chat-icon">◉</span><span>Chat with us</span></a>
 <header class="nav" id="nav"><div class="container navrow">
   <a class="brand" href="#home"><img class="brand-logo" src="/oladamz-logo.webp?v=20261224" alt="OLADAMZ Projects & Coatings logo"><span><strong>OLADAMZ</strong><small>Projects & Coatings</small></span></a>
   <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
